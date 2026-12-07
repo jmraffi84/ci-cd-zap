@@ -1,0 +1,19 @@
+name: ZAP Security Scan
+
+on:
+  push:
+    branches: [ "main" ] 
+  workflow_dispatch:      
+
+jobs:
+  zap_scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Run ZAP Baseline Scan
+        uses: zaproxy/action-baseline@v0.14.0
+        with:
+          target: 'https://mohammed-protfolio.netlify.app/'
+          fail_action: false # Prevents your build from showing a red X on minor warnings
