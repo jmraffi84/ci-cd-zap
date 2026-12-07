@@ -17,7 +17,7 @@ jobs:
         with:
           target: 'https://mohammed-protfolio.netlify.app/'
           fail_action: false # Prevents your build from showing a red X on minor warnings
-
+          allow_issue_writing: false
       - name: set up python
         uses: actions/setup-python@v4
         with:
