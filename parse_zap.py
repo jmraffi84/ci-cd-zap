@@ -3,7 +3,7 @@ import os
 import re
 
 REPORT_FILE = "report_json.json"
-SARIF_FILE = "zap-results.sarif"
+SARIF_FILE = "zap_results.sarif"
 
 
 def clean_html(text):
@@ -92,7 +92,7 @@ def main():
         "## Automated Security Triage Report",
         f"**Target:** `{target_url}`\n",
         f"- **High Risk Findings:** {len(high_risks)}",
-        
+
         f"- **Medium Risk Findings:** {len(medium_risks)}\n",
     ]
 
