@@ -25,3 +25,8 @@ jobs:
 
       - name: Run Automated Risk Triage script
         run: python parse_zap.py
+
+      - name : Upload SARIF file to GitHub Security
+        uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: zap_results.sarif
