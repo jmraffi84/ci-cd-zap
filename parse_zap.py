@@ -92,6 +92,7 @@ def main():
         "## Automated Security Triage Report",
         f"**Target:** `{target_url}`\n",
         f"- **High Risk Findings:** {len(high_risks)}",
+        
         f"- **Medium Risk Findings:** {len(medium_risks)}\n",
     ]
 
