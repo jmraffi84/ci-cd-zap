@@ -3,7 +3,11 @@ name: ZAP Security Scan
 on:
   push:
     branches: [ "main" ] 
-  workflow_dispatch:      
+  workflow_dispatch:     
+
+  permissions:
+  contents: read
+  security-events: write 
 
 jobs:
   zap_scan:
